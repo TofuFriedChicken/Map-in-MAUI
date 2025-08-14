@@ -1,0 +1,1 @@
+C:\Uni\SoSe_4\Programmieren_2\ubung\vs_code_karte\vs_code_karte.csproj;x64
